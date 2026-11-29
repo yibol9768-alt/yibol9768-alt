@@ -1,8 +1,8 @@
 # Hi, I’m Yibo Liu 👋
 
-### AI agents · Evaluation · Research tools
+### AI agents · LLM inference · Evaluation & research tools
 
-I build tools to make AI agents **useful, inspectable, and measurable** — from retrieval and research workflows to reproducible benchmarks and interactive evaluation. I also contribute correctness fixes and regression tests to open-source LLM inference engines.
+I build tools to make AI agents **useful, inspectable, and measurable** — from retrieval and research workflows to reproducible benchmarks and interactive evaluation. I also contribute correctness fixes, kernel optimizations, and regression tests to open-source LLM inference engines and GPU/accelerator libraries.
 
 B.Sc. student in Information and Computing Science at **Beijing University of Posts and Telecommunications (BUPT)**, graduating in 2027. **Admitted to the master’s program at BUPT’s School of Computer Science, starting in 2027.** Open to remote AI / agent engineering and research internships.
 
@@ -65,7 +65,7 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
 <sub>Updated every 30 minutes.</sub>
 <!-- MERGED-PRS:END -->
 
-[All merged public PRs](https://github.com/pulls?q=is%3Apr+author%3Ayibol9768-alt+is%3Amerged+is%3Apublic) · [Open public PRs](https://github.com/pulls?q=is%3Apr+author%3Ayibol9768-alt+is%3Aopen+is%3Apublic)
+[All merged public PRs](https://github.com/pulls?q=is%3Apr+author%3Ayibol9768-alt+is%3Amerged+is%3Apublic+-user%3Ayibol9768-alt)
 
 ## Selected projects
 
@@ -80,7 +80,7 @@ More research code: [HybridAttn](https://github.com/yibol9768-alt/HybridAttn) ·
 
 ## Engineering focus
 
-**Python · PyTorch · FastAPI · asyncio · SQLAlchemy · React · TypeScript · Docker · Git**
+**Python · PyTorch · Triton · CUDA · FastAPI · asyncio · SQLAlchemy · React · TypeScript · Docker · Git**
 
 My interests include agent evaluation, retrieval and grounding, research-workflow orchestration, and reliable tool/API integration. I care about reproducible results, clear failure modes, and interfaces that people can actually use.
 
