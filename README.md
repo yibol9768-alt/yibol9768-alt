@@ -13,7 +13,7 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
 ## Merged open-source contributions
 
 <!-- MERGED-PRS:START -->
-**14 merged PRs · 7 upstream repositories**
+**15 merged PRs · 8 upstream repositories**
 
 <table width="100%">
   <thead>
@@ -24,6 +24,11 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><strong><a href="https://github.com/vllm-project/humming">vllm-project/humming</a></strong></td>
+      <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Avllm-project%2Fhumming">1</a></td>
+      <td><a href="https://github.com/vllm-project/humming/pull/240">#240</a></td>
+    </tr>
     <tr>
       <td><strong><a href="https://github.com/sgl-project/sglang">sgl-project/sglang</a></strong></td>
       <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Asgl-project%2Fsglang">3</a></td>
