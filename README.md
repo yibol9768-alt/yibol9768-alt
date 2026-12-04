@@ -13,7 +13,7 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
 ## Merged open-source contributions
 
 <!-- MERGED-PRS:START -->
-**15 merged PRs · 8 upstream repositories**
+**17 merged PRs · 9 upstream repositories**
 
 <table width="100%">
   <thead>
@@ -24,6 +24,16 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><strong><a href="https://github.com/deepset-ai/haystack-core-integrations">deepset-ai/haystack-core-integrations</a></strong></td>
+      <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Adeepset-ai%2Fhaystack-core-integrations">2</a></td>
+      <td><a href="https://github.com/deepset-ai/haystack-core-integrations/pull/4280">#4280</a> · <a href="https://github.com/deepset-ai/haystack-core-integrations/pull/4268">#4268</a></td>
+    </tr>
+    <tr>
+      <td><strong><a href="https://github.com/LMCache/LMCache">LMCache/LMCache</a></strong></td>
+      <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3ALMCache%2FLMCache">1</a></td>
+      <td><a href="https://github.com/LMCache/LMCache/pull/6937">#6937</a></td>
+    </tr>
     <tr>
       <td><strong><a href="https://github.com/vllm-project/humming">vllm-project/humming</a></strong></td>
       <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Avllm-project%2Fhumming">1</a></td>
@@ -58,11 +68,6 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
       <td><strong><a href="https://github.com/huggingface/transformers">huggingface/transformers</a></strong></td>
       <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Ahuggingface%2Ftransformers">2</a></td>
       <td><a href="https://github.com/huggingface/transformers/pull/50758">#50758</a> · <a href="https://github.com/huggingface/transformers/pull/50763">#50763</a></td>
-    </tr>
-    <tr>
-      <td><strong><a href="https://github.com/deepset-ai/haystack-core-integrations">deepset-ai/haystack-core-integrations</a></strong></td>
-      <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Adeepset-ai%2Fhaystack-core-integrations">1</a></td>
-      <td><a href="https://github.com/deepset-ai/haystack-core-integrations/pull/4268">#4268</a></td>
     </tr>
   </tbody>
 </table>
