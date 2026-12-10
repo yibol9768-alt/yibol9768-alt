@@ -13,7 +13,7 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
 ## Merged open-source contributions
 
 <!-- MERGED-PRS:START -->
-**17 merged PRs · 9 upstream repositories**
+**18 merged PRs · 10 upstream repositories**
 
 <table width="100%">
   <thead>
@@ -24,6 +24,11 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><strong><a href="https://github.com/flashinfer-ai/flashinfer">flashinfer-ai/flashinfer</a></strong></td>
+      <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Aflashinfer-ai%2Fflashinfer">1</a></td>
+      <td><a href="https://github.com/flashinfer-ai/flashinfer/pull/10115">#10115</a></td>
+    </tr>
     <tr>
       <td><strong><a href="https://github.com/deepset-ai/haystack-core-integrations">deepset-ai/haystack-core-integrations</a></strong></td>
       <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Adeepset-ai%2Fhaystack-core-integrations">2</a></td>
