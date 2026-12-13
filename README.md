@@ -13,7 +13,7 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
 ## Merged open-source contributions
 
 <!-- MERGED-PRS:START -->
-**18 merged PRs · 10 upstream repositories**
+**19 merged PRs · 11 upstream repositories**
 
 <table width="100%">
   <thead>
@@ -24,6 +24,11 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><strong><a href="https://github.com/nushell/nushell">nushell/nushell</a></strong></td>
+      <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Anushell%2Fnushell">1</a></td>
+      <td><a href="https://github.com/nushell/nushell/pull/19808">#19808</a></td>
+    </tr>
     <tr>
       <td><strong><a href="https://github.com/flashinfer-ai/flashinfer">flashinfer-ai/flashinfer</a></strong></td>
       <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Aflashinfer-ai%2Fflashinfer">1</a></td>
@@ -69,15 +74,10 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
       <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Aag2ai%2Fag2">1</a></td>
       <td><a href="https://github.com/ag2ai/ag2/pull/3684">#3684</a></td>
     </tr>
-    <tr>
-      <td><strong><a href="https://github.com/huggingface/transformers">huggingface/transformers</a></strong></td>
-      <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Ahuggingface%2Ftransformers">2</a></td>
-      <td><a href="https://github.com/huggingface/transformers/pull/50758">#50758</a> · <a href="https://github.com/huggingface/transformers/pull/50763">#50763</a></td>
-    </tr>
   </tbody>
 </table>
 
-<sub>Updated every 30 minutes.</sub>
+<sub>Updated every 30 minutes. Showing the 10 most recently contributed repositories.</sub>
 <!-- MERGED-PRS:END -->
 
 [All merged public PRs](https://github.com/pulls?q=is%3Apr+author%3Ayibol9768-alt+is%3Amerged+is%3Apublic+-user%3Ayibol9768-alt)
