@@ -13,7 +13,7 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
 ## Merged open-source contributions
 
 <!-- MERGED-PRS:START -->
-**19 merged PRs · 11 upstream repositories**
+**20 merged PRs · 12 upstream repositories**
 
 <table width="100%">
   <thead>
@@ -24,6 +24,11 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><strong><a href="https://github.com/openxla/tokamax">openxla/tokamax</a></strong></td>
+      <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Aopenxla%2Ftokamax">1</a></td>
+      <td><a href="https://github.com/openxla/tokamax/pull/2136">#2136</a></td>
+    </tr>
     <tr>
       <td><strong><a href="https://github.com/nushell/nushell">nushell/nushell</a></strong></td>
       <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Anushell%2Fnushell">1</a></td>
@@ -68,11 +73,6 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
       <td><strong><a href="https://github.com/livekit/agents">livekit/agents</a></strong></td>
       <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Alivekit%2Fagents">1</a></td>
       <td><a href="https://github.com/livekit/agents/pull/8571">#8571</a></td>
-    </tr>
-    <tr>
-      <td><strong><a href="https://github.com/ag2ai/ag2">ag2ai/ag2</a></strong></td>
-      <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Aag2ai%2Fag2">1</a></td>
-      <td><a href="https://github.com/ag2ai/ag2/pull/3684">#3684</a></td>
     </tr>
   </tbody>
 </table>
