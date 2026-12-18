@@ -13,7 +13,7 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
 ## Merged open-source contributions
 
 <!-- MERGED-PRS:START -->
-**21 merged PRs · 12 upstream repositories**
+**22 merged PRs · 12 upstream repositories**
 
 <table width="100%">
   <thead>
@@ -24,6 +24,11 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><strong><a href="https://github.com/vllm-project/vllm">vllm-project/vllm</a></strong></td>
+      <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Avllm-project%2Fvllm">6</a></td>
+      <td><a href="https://github.com/vllm-project/vllm/pull/62148">#62148</a> · <a href="https://github.com/vllm-project/vllm/pull/68223">#68223</a> · <a href="https://github.com/vllm-project/vllm/pull/68055">#68055</a> · <a href="https://github.com/vllm-project/vllm/pull/67904">#67904</a> · <a href="https://github.com/vllm-project/vllm/pull/67813">#67813</a> · <a href="https://github.com/vllm-project/vllm/pull/67469">#67469</a></td>
+    </tr>
     <tr>
       <td><strong><a href="https://github.com/nushell/nushell">nushell/nushell</a></strong></td>
       <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Anushell%2Fnushell">2</a></td>
@@ -58,11 +63,6 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
       <td><strong><a href="https://github.com/sgl-project/sglang">sgl-project/sglang</a></strong></td>
       <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Asgl-project%2Fsglang">3</a></td>
       <td><a href="https://github.com/sgl-project/sglang/pull/50615">#50615</a> · <a href="https://github.com/sgl-project/sglang/pull/50609">#50609</a> · <a href="https://github.com/sgl-project/sglang/pull/44861">#44861</a></td>
-    </tr>
-    <tr>
-      <td><strong><a href="https://github.com/vllm-project/vllm">vllm-project/vllm</a></strong></td>
-      <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Avllm-project%2Fvllm">5</a></td>
-      <td><a href="https://github.com/vllm-project/vllm/pull/68223">#68223</a> · <a href="https://github.com/vllm-project/vllm/pull/68055">#68055</a> · <a href="https://github.com/vllm-project/vllm/pull/67904">#67904</a> · <a href="https://github.com/vllm-project/vllm/pull/67813">#67813</a> · <a href="https://github.com/vllm-project/vllm/pull/67469">#67469</a></td>
     </tr>
     <tr>
       <td><strong><a href="https://github.com/vllm-project/semantic-router">vllm-project/semantic-router</a></strong></td>
