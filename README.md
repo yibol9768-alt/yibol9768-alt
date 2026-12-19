@@ -13,7 +13,7 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
 ## Merged open-source contributions
 
 <!-- MERGED-PRS:START -->
-**22 merged PRs · 12 upstream repositories**
+**23 merged PRs · 12 upstream repositories**
 
 <table width="100%">
   <thead>
@@ -24,6 +24,11 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><strong><a href="https://github.com/flashinfer-ai/flashinfer">flashinfer-ai/flashinfer</a></strong></td>
+      <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Aflashinfer-ai%2Fflashinfer">2</a></td>
+      <td><a href="https://github.com/flashinfer-ai/flashinfer/pull/7006">#7006</a> · <a href="https://github.com/flashinfer-ai/flashinfer/pull/10115">#10115</a></td>
+    </tr>
     <tr>
       <td><strong><a href="https://github.com/vllm-project/vllm">vllm-project/vllm</a></strong></td>
       <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Avllm-project%2Fvllm">6</a></td>
@@ -38,11 +43,6 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
       <td><strong><a href="https://github.com/openxla/tokamax">openxla/tokamax</a></strong></td>
       <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Aopenxla%2Ftokamax">1</a></td>
       <td><a href="https://github.com/openxla/tokamax/pull/2136">#2136</a></td>
-    </tr>
-    <tr>
-      <td><strong><a href="https://github.com/flashinfer-ai/flashinfer">flashinfer-ai/flashinfer</a></strong></td>
-      <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Aflashinfer-ai%2Fflashinfer">1</a></td>
-      <td><a href="https://github.com/flashinfer-ai/flashinfer/pull/10115">#10115</a></td>
     </tr>
     <tr>
       <td><strong><a href="https://github.com/deepset-ai/haystack-core-integrations">deepset-ai/haystack-core-integrations</a></strong></td>
