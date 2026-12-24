@@ -97,9 +97,37 @@ def render(prs):
     all_url = "https://github.com/pulls?" + urlencode({
         "q": f"is:pr author:{USERNAME} is:merged is:public -user:{USERNAME}",
     })
+
+    def repo_search_url(repo, contributions):
+        if any(pr.get("commitUrl") for pr in contributions):
+            return f"https://github.com/{repo}/commits?" + urlencode({"author": USERNAME})
+        return "https://github.com/pulls?" + urlencode({
+            "q": f"is:pr is:merged author:{USERNAME} repo:{repo}",
+        })
+
+    # Compact one-line summary strip sorted by PR count desc (stable: recency desc on ties).
+    by_count = sorted(
+        repositories.items(),
+        key=lambda item: -len(item[1]),
+    )
+    compact_items = []
+    for repo, contributions in by_count:
+        short_name = repo.split("/", 1)[1]
+        if short_name in {"agents", "ag2"}:
+            short_name = repo
+        url = repo_search_url(repo, contributions)
+        compact_items.append(
+            f'<a href="{html.escape(url)}">{html.escape(short_name)}</a> ({len(contributions)})'
+        )
+
     lines = [
         f'**{len(prs)} merged PRs · {len(repositories)} upstream repositories** · '
         f'<a href="{html.escape(all_url)}">view on GitHub</a>',
+        "",
+        " · ".join(compact_items) if compact_items else "No merged upstream PRs yet.",
+        "",
+        "<details>",
+        f"<summary>Full PR list ({len(prs)} PRs across {len(repositories)} repos)</summary>",
         "",
         '<table width="100%">',
         "  <thead>",
@@ -111,15 +139,8 @@ def render(prs):
         "  </thead>",
         "  <tbody>",
     ]
-    for repo, contributions in list(repositories.items())[:20]:
-        if any(pr.get("commitUrl") for pr in contributions):
-            search_url = f"https://github.com/{repo}/commits?" + urlencode({
-                "author": USERNAME,
-            })
-        else:
-            search_url = "https://github.com/pulls?" + urlencode({
-                "q": f"is:pr is:merged author:{USERNAME} repo:{repo}",
-            })
+    for repo, contributions in repositories.items():
+        search_url = repo_search_url(repo, contributions)
         links = " · ".join(
             (
                 f'<a href="{html.escape(pr["url"])}">#{pr["number"]}</a> '
@@ -140,13 +161,16 @@ def render(prs):
         ])
     if not prs:
         lines.append('    <tr><td>—</td><td align="center">0</td><td>No merged upstream PRs yet.</td></tr>')
-    lines.extend(["  </tbody>", "</table>"])
     note = "Auto-updated every 30 min."
-    if len(repositories) > 20:
-        note += " Showing the 20 most recently contributed repositories."
     if any(pr.get("commitUrl") for pr in prs):
         note += " Includes CLI-merged PRs landed on upstream default branches."
-    lines.extend(["", f"<sub>{note}</sub>"])
+    lines.extend([
+        "  </tbody>",
+        "</table>",
+        "",
+        f"<sub>{note}</sub>",
+        "</details>",
+    ])
     return "\n".join(lines)
 
 

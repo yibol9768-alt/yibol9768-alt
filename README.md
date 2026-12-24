@@ -42,6 +42,11 @@ B.Sc. in Information and Computing Science at **Beijing University of Posts and 
 <!-- MERGED-PRS:START -->
 **24 merged PRs · 13 upstream repositories** · <a href="https://github.com/pulls?q=is%3Apr+author%3Ayibol9768-alt+is%3Amerged+is%3Apublic+-user%3Ayibol9768-alt">view on GitHub</a>
 
+<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Avllm-project%2Fvllm">vllm</a> (6) · <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Asgl-project%2Fsglang">sglang</a> (3) · <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Aflashinfer-ai%2Fflashinfer">flashinfer</a> (2) · <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Anushell%2Fnushell">nushell</a> (2) · <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Adeepset-ai%2Fhaystack-core-integrations">haystack-core-integrations</a> (2) · <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Ahuggingface%2Ftransformers">transformers</a> (2) · <a href="https://github.com/curl/curl/commits?author=yibol9768-alt">curl</a> (1) · <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Aopenxla%2Ftokamax">tokamax</a> (1) · <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3ALMCache%2FLMCache">LMCache</a> (1) · <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Avllm-project%2Fhumming">humming</a> (1) · <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Avllm-project%2Fsemantic-router">semantic-router</a> (1) · <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Alivekit%2Fagents">livekit/agents</a> (1) · <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Aag2ai%2Fag2">ag2ai/ag2</a> (1)
+
+<details>
+<summary>Full PR list (24 PRs across 13 repos)</summary>
+
 <table width="100%">
   <thead>
     <tr>
@@ -120,6 +125,7 @@ B.Sc. in Information and Computing Science at **Beijing University of Posts and 
 </table>
 
 <sub>Auto-updated every 30 min. Includes CLI-merged PRs landed on upstream default branches.</sub>
+</details>
 <!-- MERGED-PRS:END -->
 
 <sub><strong>Stack:</strong> Python · C++ / CUDA / CuTe / Triton · Rust · PyTorch · JAX · FastAPI · TypeScript</sub>
