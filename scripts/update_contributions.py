@@ -94,20 +94,24 @@ def render(prs):
         repo = pr["repository"]["nameWithOwner"]
         repositories.setdefault(repo, []).append(pr)
 
+    all_url = "https://github.com/pulls?" + urlencode({
+        "q": f"is:pr author:{USERNAME} is:merged is:public -user:{USERNAME}",
+    })
     lines = [
-        f"**{len(prs)} merged PRs · {len(repositories)} upstream repositories**",
+        f'**{len(prs)} merged PRs · {len(repositories)} upstream repositories** · '
+        f'<a href="{html.escape(all_url)}">view on GitHub</a>',
         "",
         '<table width="100%">',
         "  <thead>",
         "    <tr>",
         '      <th width="320" align="left" scope="col">Repository</th>',
-        '      <th width="110" align="center" scope="col">Merged PRs</th>',
-        '      <th width="430" align="left" scope="col">Recent PRs</th>',
+        '      <th width="80" align="center" scope="col">PRs</th>',
+        '      <th width="460" align="left" scope="col">Merged</th>',
         "    </tr>",
         "  </thead>",
         "  <tbody>",
     ]
-    for repo, contributions in list(repositories.items())[:10]:
+    for repo, contributions in list(repositories.items())[:20]:
         if any(pr.get("commitUrl") for pr in contributions):
             search_url = f"https://github.com/{repo}/commits?" + urlencode({
                 "author": USERNAME,
@@ -137,9 +141,9 @@ def render(prs):
     if not prs:
         lines.append('    <tr><td>—</td><td align="center">0</td><td>No merged upstream PRs yet.</td></tr>')
     lines.extend(["  </tbody>", "</table>"])
-    note = "Updated every 30 minutes."
-    if len(repositories) > 10:
-        note += " Showing the 10 most recently contributed repositories."
+    note = "Auto-updated every 30 min."
+    if len(repositories) > 20:
+        note += " Showing the 20 most recently contributed repositories."
     if any(pr.get("commitUrl") for pr in prs):
         note += " Includes CLI-merged PRs landed on upstream default branches."
     lines.extend(["", f"<sub>{note}</sub>"])
