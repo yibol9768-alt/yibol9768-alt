@@ -105,29 +105,12 @@ def render(prs):
             "q": f"is:pr is:merged author:{USERNAME} repo:{repo}",
         })
 
-    # Compact one-line summary strip sorted by PR count desc (stable: recency desc on ties).
-    by_count = sorted(
-        repositories.items(),
-        key=lambda item: -len(item[1]),
-    )
-    compact_items = []
-    for repo, contributions in by_count:
-        short_name = repo.split("/", 1)[1]
-        if short_name in {"agents", "ag2"}:
-            short_name = repo
-        url = repo_search_url(repo, contributions)
-        compact_items.append(
-            f'<a href="{html.escape(url)}">{html.escape(short_name)}</a> ({len(contributions)})'
-        )
-
     lines = [
-        f'**{len(prs)} merged PRs · {len(repositories)} upstream repositories** · '
-        f'<a href="{html.escape(all_url)}">view on GitHub</a>',
-        "",
-        " · ".join(compact_items) if compact_items else "No merged upstream PRs yet.",
+        f'Total: **{len(prs)} merged PRs** across **{len(repositories)} upstream repositories** '
+        f'([view on GitHub]({all_url})).',
         "",
         "<details>",
-        f"<summary>Full PR list ({len(prs)} PRs across {len(repositories)} repos)</summary>",
+        "<summary>Full list by repository</summary>",
         "",
         '<table width="100%">',
         "  <thead>",
