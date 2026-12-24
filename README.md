@@ -13,7 +13,7 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
 ## Merged open-source contributions
 
 <!-- MERGED-PRS:START -->
-**23 merged PRs · 12 upstream repositories**
+**24 merged PRs · 13 upstream repositories**
 
 <table width="100%">
   <thead>
@@ -28,6 +28,11 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
       <td><strong><a href="https://github.com/flashinfer-ai/flashinfer">flashinfer-ai/flashinfer</a></strong></td>
       <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Aflashinfer-ai%2Fflashinfer">2</a></td>
       <td><a href="https://github.com/flashinfer-ai/flashinfer/pull/7006">#7006</a> · <a href="https://github.com/flashinfer-ai/flashinfer/pull/10115">#10115</a></td>
+    </tr>
+    <tr>
+      <td><strong><a href="https://github.com/curl/curl">curl/curl</a></strong></td>
+      <td align="center"><a href="https://github.com/curl/curl/commits?author=yibol9768-alt">1</a></td>
+      <td><a href="https://github.com/curl/curl/pull/24455">#24455</a> (<a href="https://github.com/curl/curl/commit/d8e5ae3e785907b489d721ef0e0ec003230541a0">commit</a>)</td>
     </tr>
     <tr>
       <td><strong><a href="https://github.com/vllm-project/vllm">vllm-project/vllm</a></strong></td>
@@ -69,15 +74,10 @@ B.Sc. student in Information and Computing Science at **Beijing University of Po
       <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Avllm-project%2Fsemantic-router">1</a></td>
       <td><a href="https://github.com/vllm-project/semantic-router/pull/7204">#7204</a></td>
     </tr>
-    <tr>
-      <td><strong><a href="https://github.com/livekit/agents">livekit/agents</a></strong></td>
-      <td align="center"><a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Ayibol9768-alt+repo%3Alivekit%2Fagents">1</a></td>
-      <td><a href="https://github.com/livekit/agents/pull/8571">#8571</a></td>
-    </tr>
   </tbody>
 </table>
 
-<sub>Updated every 30 minutes. Showing the 10 most recently contributed repositories.</sub>
+<sub>Updated every 30 minutes. Showing the 10 most recently contributed repositories. Includes CLI-merged PRs landed on upstream default branches.</sub>
 <!-- MERGED-PRS:END -->
 
 [All merged public PRs](https://github.com/pulls?q=is%3Apr+author%3Ayibol9768-alt+is%3Amerged+is%3Apublic+-user%3Ayibol9768-alt)

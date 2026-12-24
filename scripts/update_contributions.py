@@ -12,6 +12,21 @@ USERNAME = "yibol9768-alt"
 MAX_RECENT_PRS = 8
 # Team coursework belongs with personal projects, not upstream contributions.
 EXCLUDED_REPOS = ["CollaborativeProjectsX/FusionNN_Yibo"]
+# PRs landed via maintainer CLI cherry-pick / `git am` (marked CLOSED on GitHub
+# even though the authored commit is on the upstream default branch).
+CLI_MERGED_PRS = [
+    {
+        "number": 24455,
+        "url": "https://github.com/curl/curl/pull/24455",
+        "mergedAt": "2026-12-18T17:04:30Z",
+        "commitUrl": "https://github.com/curl/curl/commit/d8e5ae3e785907b489d721ef0e0ec003230541a0",
+        "repository": {
+            "nameWithOwner": "curl/curl",
+            "isFork": False,
+            "owner": {"login": "curl"},
+        },
+    },
+]
 START = "<!-- MERGED-PRS:START -->"
 END = "<!-- MERGED-PRS:END -->"
 QUERY = " ".join([
@@ -63,6 +78,12 @@ def fetch_prs(token):
             if not repo["isFork"] and repo["owner"]["login"].lower() != USERNAME.lower():
                 prs.append(pr)
         if not search["pageInfo"]["hasNextPage"]:
+            seen = {(pr["repository"]["nameWithOwner"].lower(), pr["number"]) for pr in prs}
+            for pr in CLI_MERGED_PRS:
+                key = (pr["repository"]["nameWithOwner"].lower(), pr["number"])
+                if key not in seen:
+                    prs.append(pr)
+                    seen.add(key)
             return sorted(prs, key=lambda pr: (pr["mergedAt"], pr["url"]), reverse=True)
         cursor = search["pageInfo"]["endCursor"]
 
@@ -87,11 +108,21 @@ def render(prs):
         "  <tbody>",
     ]
     for repo, contributions in list(repositories.items())[:10]:
-        search_url = "https://github.com/pulls?" + urlencode({
-            "q": f"is:pr is:merged author:{USERNAME} repo:{repo}",
-        })
+        if any(pr.get("commitUrl") for pr in contributions):
+            search_url = f"https://github.com/{repo}/commits?" + urlencode({
+                "author": USERNAME,
+            })
+        else:
+            search_url = "https://github.com/pulls?" + urlencode({
+                "q": f"is:pr is:merged author:{USERNAME} repo:{repo}",
+            })
         links = " · ".join(
-            f'<a href="{html.escape(pr["url"])}">#{pr["number"]}</a>'
+            (
+                f'<a href="{html.escape(pr["url"])}">#{pr["number"]}</a> '
+                f'(<a href="{html.escape(pr["commitUrl"])}">commit</a>)'
+                if pr.get("commitUrl")
+                else f'<a href="{html.escape(pr["url"])}">#{pr["number"]}</a>'
+            )
             for pr in contributions[:MAX_RECENT_PRS]
         )
         lines.extend([
@@ -109,6 +140,8 @@ def render(prs):
     note = "Updated every 30 minutes."
     if len(repositories) > 10:
         note += " Showing the 10 most recently contributed repositories."
+    if any(pr.get("commitUrl") for pr in prs):
+        note += " Includes CLI-merged PRs landed on upstream default branches."
     lines.extend(["", f"<sub>{note}</sub>"])
     return "\n".join(lines)
 
